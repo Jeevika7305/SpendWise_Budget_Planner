@@ -19,7 +19,7 @@ A simple and responsive web-based budget tracking application that helps users m
 - Git & GitHub
 
 ## 🌍 Live Demo
-(After enabling GitHub Pages, paste your live link here)
+https://jeevika7305.github.io/SpendWise_Budget_Planner/
 
 ## 📌 Future Improvements
 - Firebase integration
