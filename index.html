@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpendWise - Budget Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>SpendWise - Monthly Budget Planner</h2>
+
+    <!-- Set Budget Section -->
+    <div class="section">
+        <input type="number" id="budgetInput" placeholder="Enter Monthly Budget">
+        <button onclick="setBudget()">Set Budget</button>
+    </div>
+
+    <!-- Add Expense Section -->
+    <div class="section">
+    <input type="number" id="expenseInput" placeholder="Enter Expense Amount">
+    
+    <select id="categoryInput">
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Bills">Bills</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <button onclick="addExpense()">Add Expense</button>
+</div>
+
+    <!-- Summary Section -->
+    <div class="summary">
+        <p>Total Budget: ₹<span id="budgetDisplay">0</span></p>
+        <p>Total Spent: ₹<span id="spentDisplay">0</span></p>
+        <p>Remaining: ₹<span id="remainingDisplay">0</span></p>
+        <p>Used: <span id="percentDisplay">0</span>%</p>
+    </div>
+
+    <h3>Expense History</h3>
+    <ul id="expenseList"></ul>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div id="progressBar" class="progress-bar"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
